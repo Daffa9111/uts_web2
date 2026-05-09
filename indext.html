@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UTS WEB 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>PENDAFTARAN MAHASISWA BARU</h1>
+
+    <form id="formPendaftaran">
+
+        <label>Jumlah Input Data</label>
+        <input type="number" id="jumlah" required>
+
+        <label>Kode Pendaftaran</label>
+        <input type="text" id="kode" required>
+
+        <label>Nama Pendaftar</label>
+        <input type="text" id="nama" required>
+
+        <label>Jenis Kelamin</label>
+        <select id="jk">
+            <option>Laki-laki</option>
+            <option>Perempuan</option>
+        </select>
+
+        <label>Tempat Lahir</label>
+        <input type="text" id="tempat" required>
+
+        <label>Tanggal Lahir</label>
+        <input type="date" id="tanggal" required>
+
+        <label>Asal Sekolah</label>
+        <input type="text" id="asal" required>
+
+        <label>Pekerjaan Ortu</label>
+        <input type="text" id="ortu" required>
+
+        <label>Nilai Matematika</label>
+        <input type="number" id="mat" required>
+
+        <label>Nilai Inggris</label>
+        <input type="number" id="ing" required>
+
+        <label>Nilai Umum</label>
+        <input type="number" id="umum" required>
+
+        <button type="submit">SIMPAN</button>
+
+    </form>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Kode</th>
+                <th>Nama</th>
+                <th>Tmp Lahir</th>
+                <th>JK</th>
+                <th>Tgl Lahir</th>
+                <th>Pek. Ortu</th>
+                <th>Tempat Tes</th>
+                <th>Mat</th>
+                <th>Ing</th>
+                <th>Umum</th>
+                <th>Rata-rata</th>
+                <th>Keterangan</th>
+            </tr>
+        </thead>
+
+        <tbody id="hasil"></tbody>
+
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
